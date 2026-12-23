@@ -16,7 +16,7 @@ window.PORTFOLIO = {
   profile: {
     name: "Taha Ahmed",
     role: "Unity Game Developer",
-    location: "Quetta, Pakistan",
+    location: "Faisal Town, Lahore",
     availability: "Taking select freelance projects",
     tagline: "I build high-performance games that feel amazing to play.",
 
